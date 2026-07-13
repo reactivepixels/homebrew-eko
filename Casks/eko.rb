@@ -1,12 +1,12 @@
 cask "eko" do
-  version "0.4.25"
-  sha256 "786990c66a32baa9da44e088a21cd20fc5811ca257a48c156778b31994236f12"
+  version "0.4.31"
+  sha256 "96d7fb449c06deea57032a11dcf5430b4ec6c844bcdfab3ed071f143647f9812"
 
   url "https://github.com/reactivepixels/eko/releases/download/v#{version}/EKO_#{version}_universal.dmg",
       verified: "github.com/reactivepixels/eko/"
   name "EKO"
   desc "Bit-perfect audiophile music player for macOS"
-  homepage "https://eko.reactivepixels.com/"
+  homepage "https://reactivepixels.com/eko"
 
   # Signed & notarized universal build (Apple Silicon + Intel); the app updates itself.
   auto_updates true
