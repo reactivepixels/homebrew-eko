@@ -1,11 +1,11 @@
 cask "eko" do
-  version "0.4.31"
-  sha256 "96d7fb449c06deea57032a11dcf5430b4ec6c844bcdfab3ed071f143647f9812"
+  version "0.4.35"
+  sha256 "b9185e91a1d87717a481107eb2538edeec3e3191fffc98f540ab762967b3e56c"
 
   url "https://github.com/reactivepixels/eko/releases/download/v#{version}/EKO_#{version}_universal.dmg",
       verified: "github.com/reactivepixels/eko/"
   name "EKO"
-  desc "Bit-perfect audiophile music player for macOS"
+  desc "Player for Navidrome and self-hosted music libraries"
   homepage "https://reactivepixels.com/eko"
 
   # Signed & notarized universal build (Apple Silicon + Intel); the app updates itself.
