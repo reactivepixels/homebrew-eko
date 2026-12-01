@@ -1,6 +1,6 @@
 cask "eko" do
-  version "0.4.38"
-  sha256 "a2eceb1bf993433cc3c876195b185724c4bfd31b896129f2aadf461aee244cf1"
+  version "0.5.0"
+  sha256 "6cec6d1ae43c6c6a7a6f5078dce50e47490f591c99e9d875f45a5f4f5c331bc8"
 
   url "https://github.com/reactivepixels/eko/releases/download/v#{version}/EKO_#{version}_universal.dmg",
       verified: "github.com/reactivepixels/eko/"
